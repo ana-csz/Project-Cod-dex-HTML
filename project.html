@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sabor & Arte | Italian Bistro</title>
+    <style>
+        body { font-family: 'Segoe UI', sans-serif; line-height: 1.6; color: #333; max-width: 800px; margin: auto; padding: 20px; }
+        header { text-align: center; background: #f8f9fa; padding: 20px; border-radius: 10px; }
+        #header-img { width: 100%; max-height: 300px; object-fit: cover; border-radius: 10px; }
+        nav { margin: 20px 0; background: #333; padding: 10px; border-radius: 5px; }
+        nav a { color: white; margin: 0 15px; text-decoration: none; font-weight: bold; }
+        .menu-item { border-bottom: 1px solid #ddd; padding: 20px 0; display: flex; align-items: center; }
+        .menu-item img { width: 120px; height: 120px; border-radius: 50%; margin-right: 20px; border: 3px solid #e67e22; }
+        form { background: #fff3e0; padding: 20px; border-radius: 10px; margin-top: 20px; }
+        label { font-weight: bold; display: block; margin-top: 10px; }
+        input[type="submit"] { background: #e67e22; color: white; border: none; padding: 10px 20px; cursor: pointer; border-radius: 5px; font-size: 1.1em; margin-top: 20px; }
+        footer { text-align: center; margin-top: 40px; font-size: 0.9em; color: #777; }
+    </style>
+</head> 
+<body>
+
+    <header>
+        <img id="header-img" src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b" alt="Interior aconchegante do restaurante">
+        <h1>Flavor & Art Bistro</h1>
+        <nav>
+            <a href="#menu">Menu</a>
+            <a href="#order-form">Place Your Order</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="menu">
+            <h2>Menu</h2>
+
+            <article class="menu-item">
+                <img src="https://images.unsplash.com/photo-1604068549290-dea0e4a305ca" alt="Pizza Margherita">
+                <div>
+                    <h3>Pizza Margherita Classica</h3>
+                    <p>Homemade tomato sauce, fresh basil and buffalo mozzarella. <i>Price: $18.00</i></p>
+                </div>
+            </article>
+
+            <article class="menu-item">
+                <img src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8" alt="Lasanha de Carne">
+                <div>
+                    <h3>Lasagna de la Nonna</h3>
+                    <p>Layers of fresh pasta with meat ragu cooked for 6 hours. <i>Price: $22.00</i></p>
+                </div>
+            </article>
+
+            <article class="menu-item">
+                <img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141" alt="Tiramisu">
+                <div>
+                    <h3>Tiramisu Especial</h3>
+                    <p>Champagne cookies soaked in espresso coffee and mascarpone cream. <i>Price: $10.00</i></p>
+                </div>
+            </article>
+        </section>
+        
+        <section id="order-form">
+            <h2>Place Your Order</h2>
+            <form action="#" method="POST">
+                
+                <label for="qty-pizza">How many Pizzas?</label>
+                <input type="number" id="qty-pizza" name="pizza_qty" min="0" value="0">
+
+                <label for="qty-lasagna">How many Lasagnas?</label>
+                <input type="number" id="qty-lasagna" name="lasagna_qty" min="0" value="0">
+
+                <label>Add-ons (Optional):</label>
+                <input type="checkbox" id="extra-cheese" name="addon" value="cheese">
+                <label style="display:inline;" for="extra-cheese">Extra Cheese</label><br>
+                <input type="checkbox" id="wine" name="addon" value="wine">
+                <label style="display:inline;" for="wine">Red Wine Glass</label>
+
+                <label>Dine-in or Takeaway?</label>
+                <input type="radio" id="dine-in" name="service" value="dine-in" checked>
+                <label style="display:inline;" for="dine-in">Dine-in</label>
+                <input type="radio" id="takeaway" name="service" value="takeaway">
+                <label style="display:inline;" for="takeaway">Takeaway</label>
+
+                <label for="requests">Special Requests:</label>
+                <textarea id="requests" name="special_requests" rows="4" placeholder="Allergies, table preference, etc."></textarea>
+
+                <input type="submit" value="Go To Checkout">
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Made with love by <b>@Beyon</b></p>
+    </footer>
+
+</body>
+</html>
